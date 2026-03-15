@@ -1,23 +1,51 @@
-<nav class="navbar navbar-expand-lg bg-white border-bottom">
-
+<header class="navbar navbar-expand-lg navbar-light bg-white border-bottom px-3">
   <div class="container-fluid">
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="#"> Admin Panel </a>
 
-    <button class="btn btn-light">
-      <i class="bi bi-list"></i>
-    </button>
+    <!-- Search -->
+    <form class="d-none d-md-flex ms-3">
+      <input class="form-control" type="search" placeholder="Search..." />
+    </form>
 
-    <div class="ms-auto d-flex align-items-center gap-3">
+    <!-- Right menu -->
+    <ul class="navbar-nav ms-auto align-items-center">
+      <!-- Notification -->
+      <li class="nav-item me-3">
+        <a class="nav-link position-relative" href="#">
+          <i class="bi bi-bell fs-5"></i>
+          <span
+            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+          >
+            3
+          </span>
+        </a>
+      </li>
 
-      <button class="btn position-relative">
-        <i class="bi bi-bell fs-5"></i>
-        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
-          2
-        </span>
-      </button>
+      <!-- User dropdown -->
+      <li class="nav-item dropdown">
+        <a
+          class="nav-link dropdown-toggle d-flex align-items-center"
+          href="#"
+          role="button"
+          data-bs-toggle="dropdown"
+        >
+          <img
+            src="https://i.pravatar.cc/40"
+            class="rounded-circle me-2"
+            width="32"
+            alt="Admin Avatar"
+          />
+          Admin
+        </a>
 
-      <img src="https://i.pravatar.cc/40" class="rounded-circle" width="35" height="35">
-
-    </div>
-
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><a class="dropdown-item" href="#">Profile</a></li>
+          <li><a class="dropdown-item" href="#">Settings</a></li>
+          <li><hr class="dropdown-divider" /></li>
+          <li><a class="dropdown-item text-danger" href="#">Logout</a></li>
+        </ul>
+      </li>
+    </ul>
   </div>
-</nav>
+</header>
