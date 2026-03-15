@@ -1,1 +1,94 @@
-<p>dashboard works!</p>
+<div class="container-fluid mt-4">
+
+  <h3 class="mb-4">Dashboard</h3>
+
+  <!-- STATISTICS -->
+  <div class="row g-3">
+
+    <div class="col-md-3">
+      <div class="card text-bg-primary shadow">
+        <div class="card-body">
+          <h5 class="card-title">Orders</h5>
+          <h2>120</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card text-bg-success shadow">
+        <div class="card-body">
+          <h5 class="card-title">Products</h5>
+          <h2>80</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card text-bg-warning shadow">
+        <div class="card-body">
+          <h5 class="card-title">Customers</h5>
+          <h2>45</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card text-bg-danger shadow">
+        <div class="card-body">
+          <h5 class="card-title">Revenue</h5>
+          <h2>$5,200</h2>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CHART + TABLE -->
+  <div class="row mt-4">
+
+    <!-- Chart -->
+    <div class="col-md-8">
+      <div class="card shadow">
+        <div class="card-header">
+          Sales Overview
+        </div>
+        <div class="card-body">
+          <canvas id="salesChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Orders -->
+    <div class="col-md-4">
+      <div class="card shadow">
+        <div class="card-header">
+          Recent Orders
+        </div>
+        <div class="card-body">
+
+          <ul class="list-group">
+
+            <li class="list-group-item d-flex justify-content-between">
+              Order #1001
+              <span class="badge bg-success">$120</span>
+            </li>
+
+            <li class="list-group-item d-flex justify-content-between">
+              Order #1002
+              <span class="badge bg-success">$90</span>
+            </li>
+
+            <li class="list-group-item d-flex justify-content-between">
+              Order #1003
+              <span class="badge bg-success">$75</span>
+            </li>
+
+          </ul>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
